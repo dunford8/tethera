@@ -1,0 +1,1 @@
+{"name":"tethera-mini-app","private":true,"version":"1.0.0","type":"module","scripts":{"start":"node server.mjs","dev":"ALLOW_DEV_AUTH=true TON_DEPOSIT_ADDRESS=UQ_DEVELOPMENT_ADDRESS node server.mjs"},"engines":{"node":">=20"}}
